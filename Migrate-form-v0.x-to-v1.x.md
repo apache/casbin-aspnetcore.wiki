@@ -14,7 +14,7 @@ public interface IEnforcerProvider
 public interface ICasbinModelProvider
 {
     // Before
-    public Enforcer? GetEnforcer();
+    public Model? GetModel();
     // Now
     public IModel? GetModel();
 }
